@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #000000;
+    text-align: center;
+    padding: 30px;
+}
+
+h1{
+    color: #ff0000;
+}
+
+textarea {
+    width: 60%;
+    font-size: 16px;
+    padding: 10px;
+    background-color: #ff0000;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background: #006604;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: black;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.result {
+    margin-top: 20px;
+    background: white;
+    display: inline-block;
+    padding: 30px; /* увеличен внутренний отступ для большего размера блока */
+    border-radius: 10px;
+    box-shadow: 0 0 15px #ccc;
+    width: 80%;
+    max-width: 700px;
+    font-size: 20px; /* увеличение размера текста */
+}
+
+/* Для увеличения картинки внутри блока */
+.result img {
+    display: block;
+    margin-top: 15px;
+    width: 500px; /* увеличенная ширина картинки */
+    height: auto; /* сохранение пропорций */
+}
